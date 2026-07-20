@@ -1,0 +1,165 @@
+export const brands = [
+  'Scrub Story',
+  'Arth by Emcure',
+  'Indulekha',
+  'McNroe',
+  'MyRaymond',
+  'Vans SEA',
+  'Borosil',
+  'Inharmony',
+  'JPC Equestrian',
+  'Columbia',
+  'Everlayer',
+  'Tramontina',
+]
+
+export const projectCategories = [
+  { id: 'all', label: 'All' },
+  { id: 'autumn', label: 'Autumn' },
+  { id: 'marmeto', label: 'Marmeto' },
+]
+
+export const projects = [
+  {
+    id: 'scrub-story',
+    brand: 'Scrub Story',
+    url: 'https://scrubroom.in/',
+    agency: 'autumn',
+    agencyLabel: 'Built at Autumn',
+    title: 'Size Assistant',
+    description:
+      'Designed and built a custom size-assistant app block for the PDP, helping shoppers pick the right fit using metafield-driven size charts and guided recommendations.',
+    tech: ['Liquid', 'JavaScript', 'Metafields', 'OS 2.0', 'App Blocks'],
+    result: '-24% Size-Related Returns',
+  },
+  {
+    id: 'mcnroe',
+    brand: 'McNroe',
+    agency: 'autumn',
+    agencyLabel: 'Built at Autumn',
+    title: 'Storefront Built From Scratch',
+    description:
+      'Built the entire Shopify Plus storefront from the ground up on Online Store 2.0 — theme architecture, custom sections, checkout customization, and analytics setup.',
+    tech: ['Shopify Plus', 'OS 2.0', 'Liquid', 'Checkout UI Extensions', 'GA4'],
+    result: '65% Faster Load Time',
+  },
+  {
+    id: 'myraymond',
+    brand: 'MyRaymond',
+    url: 'https://myraymond.com/',
+    agency: 'marmeto',
+    agencyLabel: 'Built at Marmeto',
+    title: 'Cart Drawer + Sticky ATC',
+    description:
+      'Implemented a custom cart drawer and sticky add-to-cart bar to reduce friction in the path to purchase across PDP and collection pages.',
+    tech: ['Liquid', 'JavaScript', 'Alpine.js', 'CSS'],
+    result: '+22% Checkout Initiation',
+  },
+  {
+    id: 'vans-sea',
+    brand: 'Vans SEA',
+    url: 'https://www.vans.com/en-us',
+    agency: 'marmeto',
+    agencyLabel: 'Built at Marmeto',
+    title: 'React → Shopify Migration',
+    description:
+      'Migrated a legacy React storefront to native Shopify Online Store 2.0 architecture, preserving custom UX while unlocking theme editor flexibility and faster iteration.',
+    tech: ['Liquid', 'OS 2.0', 'JavaScript', 'Theme Architecture'],
+    result: '+40 Lighthouse Score',
+  },
+  {
+    id: 'columbia',
+    brand: 'Columbia',
+    agency: 'marmeto',
+    agencyLabel: 'Built at Marmeto',
+    title: 'Storefront Revamp',
+    description:
+      'Revamped the storefront experience on Online Store 2.0 — refreshed theme architecture, custom sections, and content modules for improved UX and performance.',
+    tech: ['Liquid', 'OS 2.0', 'JavaScript', 'CSS'],
+    result: '+35% Page Performance',
+  },
+  {
+    id: 'everlayer',
+    brand: 'Everlayer',
+    url: 'https://everlayer.com/',
+    agency: 'marmeto',
+    agencyLabel: 'Built at Marmeto',
+    title: 'PDP CRO Improvements',
+    description:
+      'Executed CRO improvements on the product detail page — refined layout, content hierarchy, and interaction patterns to reduce friction in the buying decision.',
+    tech: ['Liquid', 'JavaScript', 'CRO', 'OS 2.0'],
+    result: '+18% PDP Conversion',
+  },
+  {
+    id: 'borosil',
+    brand: 'Borosil',
+    url: 'https://myborosil.com/',
+    agency: 'marmeto',
+    agencyLabel: 'Built at Marmeto',
+    title: 'Personalization Engine',
+    description:
+      'Built metafield-driven personalization modules for product recommendations and dynamic content blocks tailored to shopper segments.',
+    tech: ['Metafields', 'Shopify Functions', 'Liquid', 'JavaScript'],
+    result: '+15% Repeat Purchase Rate',
+  },
+  {
+    id: 'inharmony',
+    brand: 'Inharmony',
+    url: 'https://iaminharmony.com/',
+    agency: 'marmeto',
+    agencyLabel: 'Built at Marmeto',
+    title: 'CRO Modules + Bundle Builder',
+    description:
+      'Implemented advanced CRO modules — infinite scroll, dynamic bundle builder, and sticky ATC — plus custom animated homepage sections and blog filtering with search, sort, and tags.',
+    tech: ['Liquid', 'JavaScript', 'AJAX', 'CRO'],
+    result: '+30% Page Performance',
+  },
+  {
+    id: 'jpc-equestrian',
+    brand: 'JPC Equestrian',
+    url: 'https://www.jpcequestrian.com/',
+    agency: 'marmeto',
+    agencyLabel: 'Built at Marmeto',
+    title: 'Multi-Brand Storefront Management',
+    description:
+      'Managed 4+ sub-brand Shopify storefronts — Breeches, Jump USA, Salvation Tree, and AWST International — executing CRO initiatives across the portfolio.',
+    tech: ['Liquid', 'Shopify Plus', 'CRO', 'Performance Optimization'],
+    result: '+22% Avg. Conversion Rate',
+  },
+  {
+    id: 'tramontina',
+    brand: 'Tramontina',
+    url: 'https://tramontina.in/',
+    agency: 'autumn',
+    agencyLabel: 'Built at Autumn',
+    title: 'B2B Storefront',
+    description:
+      'Built out PDP and collection page experiences for a B2B storefront, including a React-powered page embedded within the PDP.',
+    tech: ['Liquid', 'React', 'OS 2.0', 'JavaScript', 'CSS'],
+    result: 'B2B Storefront',
+  },
+  {
+    id: 'arth-emcure',
+    brand: 'Arth by Emcure',
+    url: 'https://arthbyemcure.com/',
+    agency: 'autumn',
+    agencyLabel: 'Built at Autumn',
+    title: 'PDP Revamp',
+    description:
+      'Revamped the product detail page layout and content architecture for a pharma/wellness brand, improving information hierarchy and trust signals.',
+    tech: ['Liquid', 'OS 2.0', 'Metafields', 'CSS'],
+    result: '+20% Higher Conversion',
+  },
+  {
+    id: 'indulekha',
+    brand: 'Indulekha',
+    url: 'https://www.indulekha.co.in/',
+    agency: 'autumn',
+    agencyLabel: 'Built at Autumn',
+    title: 'PDP Revamp',
+    description:
+      'Redesigned and rebuilt the PDP experience with modular, metafield-powered content blocks and improved mobile performance.',
+    tech: ['Liquid', 'OS 2.0', 'JavaScript', 'Metafields'],
+    result: '-35% Bounce Rate',
+  },
+]
